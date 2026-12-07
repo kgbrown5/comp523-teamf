@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Client Handoff Plan | Team F COMP 523</title>
-<link rel="stylesheet" href="../styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client Handoff Plan | Team F COMP 523</title>
+  <link rel="stylesheet" href="../styles.css" />
 </head>
 <body>
 
@@ -16,136 +17,145 @@
         <li><a href="../team.html">Team</a></li>
         <li><a href="../schedule.html">Todo &amp; Schedule</a></li>
         <li><a href="../journal.html">Journal</a></li>
-        <li class="nav-dropdown"><a href="../deliverables.html" aria-haspopup="true">Deliverables</a><ul class="dropdown-menu">
-          <li><a href="rules.html">Team Rules</a></li>
-          <li><a href="specifications.html">Specifications</a></li>
-          <li><a href="platform-selection.html">Platform Selection</a></li>
-          <li><a href="architecture.html">Architecture Analysis</a></li>
-          <li><a href="systems-metaphor.html">Systems Metaphor</a></li>
-          <li><a href="https://docs.google.com/presentation/d/1eMHFSh3-HdcFHqu0aMNRiPqwZpAM95kY/edit?slide=id.p8#slide=id.p8">Midterm Presentation</a></li>
-          <li><a href="demo-10-18.html">Demo 10/18</a></li>
-          <li><a href="ethics-assignment.html">Ethics Assignment</a></li>
-          <li><a href="test-plan.html">Test Plan</a></li>
-          <li><a href="documentation-plan.html">Documentation Plan</a></li>
-          <li><a href="https://canva.link/6z348vbiidtng0o">Tech Talk</a></li>
-          <li><a href="final-checklist.html">Final Checklist</a></li>
-          <li><a href="client-handoff-plan.html" aria-current="page">Client Handoff Plan</a></li>
-          <li><a href="ethics-2.html">Ethics 2</a></li>
-          <li><a href="final-presentation.html">Final Presentation</a></li>
-        </ul></li>
+        <li class="nav-dropdown">
+          <a href="../deliverables.html" aria-haspopup="true">Deliverables</a>
+          <ul class="dropdown-menu">
+            <li><a href="rules.html">Team Rules</a></li>
+            <li><a href="specifications.html">Specifications</a></li>
+            <li><a href="platform-selection.html">Platform Selection</a></li>
+            <li><a href="architecture.html">Architecture Analysis</a></li>
+            <li><a href="systems-metaphor.html">Systems Metaphor</a></li>
+            <li><a href="https://docs.google.com/presentation/d/1eMHFSh3-HdcFHqu0aMNRiPqwZpAM95kY/edit?slide=id.p8#slide=id.p8">Midterm Presentation</a></li>
+            <li><a href="demo-10-18.html">Demo 10/18</a></li>
+            <li><a href="ethics-assignment.html">Ethics Assignment</a></li>
+            <li><a href="test-plan.html">Test Plan</a></li>
+            <li><a href="documentation-plan.html">Documentation Plan</a></li>
+            <li><a href="https://canva.link/6z348vbiidtng0o">Tech Talk</a></li>
+            <li><a href="final-checklist.html">Final Checklist</a></li>
+            <li><a href="client-handoff-plan.html" aria-current="page">Client Handoff Plan</a></li>
+          </ul>
+        </li>
       </ul>
     </nav>
   </div>
 </header>
 
 <main class="markdown-content">
-  <h1>Client handoff plan</h1>
 
-  <h2>What the client is receiving</h2>
-  <p>The Measles Vaccination (MMR) Coverage Dashboard is a public website that shows vaccination coverage at three levels:</p>
-  <ol>
-    <li>A national map of available state data.</li>
-    <li>County-level coverage within a state.</li>
-    <li>K&ndash;5 school and grade-level details where those data are available.</li>
-  </ol>
-  <p>The live demonstration is currently at <a href="https://accidda.github.io/measles-dashboard/">accidda.github.io/measles-dashboard</a>.</p>
+  <h1>Client Handoff Plan</h1>
 
-  <h2>Technical description in plain language</h2>
-  <p>This is a static web application. It has no application server, database, login system, or server that the client must purchase and maintain.</p>
+  <h2>1. Overview</h2>
+
+  <p>At the end of the semester, we will deliver the Measles Vaccination (MMR) Coverage Dashboard to Dr. Carl Pearson and ACCIDDA. Our goal is to leave Carl with a working, publicly accessible dashboard that ACCIDDA can maintain and expand as vaccination data from additional states becomes available.</p>
+
+  <p>All repositories are already owned by ACCIDDA, and the dashboard is hosted through ACCIDDA's GitHub organization. No transfer of ownership or hosting infrastructure is necessary.</p>
+
+  <h2>2. What the Client Is Receiving</h2>
+
+  <p>The dashboard allows users to explore measles vaccination coverage at the national, state, county, school, and grade levels, depending on the availability of data.</p>
+
+  <p>The live dashboard is available at <a href="https://accidda.github.io/measles-dashboard/">accidda.github.io/measles-dashboard</a>.</p>
+
+  <p>Over the course of the semester, we separated the dashboard from its underlying datasets so that individual state datasets can be developed and maintained independently.</p>
+
+  <p>The delivered system consists of the following repositories:</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Repository</th>
+        <th>Purpose</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a href="https://github.com/ACCIDDA/measles-dashboard">ACCIDDA/measles-dashboard</a></td>
+        <td>The public-facing dashboard, state registration workflow, and deployment infrastructure.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/ACCIDDA/measles-AA">ACCIDDA/measles-AA</a></td>
+        <td>The template for preparing, validating, and publishing state vaccination data.</td>
+      </tr>
+      <tr>
+        <td>ACCIDDA/measles-NC</td>
+        <td>North Carolina vaccination data.</td>
+      </tr>
+      <tr>
+        <td>ACCIDDA/measles-CA</td>
+        <td>California vaccination data.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. Hosting and Cost</h2>
+
+  <p>The dashboard is a static web application built with React, Vite, and D3. It is hosted on GitHub Pages, and GitHub Actions automatically builds and deploys the website when changes are merged into the main branch.</p>
+
+  <p>The dashboard obtains vaccination data from files published by the individual state repositories. It does not require a dedicated server, database, paid API, or user authentication system.</p>
+
+  <p>There are no anticipated additional hosting or software costs associated with continuing to use the dashboard in its current form. The primary ongoing cost to ACCIDDA will be the time required to maintain existing datasets, incorporate additional states, and update software dependencies as needed.</p>
+
+  <h2>4. Remaining Work</h2>
+
+  <p>Because the dashboard is already deployed within ACCIDDA's GitHub organization, the handoff will not require Carl to set up a new hosting environment.</p>
+
+  <p>Before our final client meeting, we will:</p>
+
   <ul>
-    <li>The interface is built with React, Vite, and D3.</li>
-    <li>GitHub Pages hosts the built website.</li>
-    <li>GitHub Actions builds and publishes the site when the production branch is updated.</li>
-    <li>Data is delivered as public CSV files. The same files used by the dashboard can be downloaded by a browser or with <code>curl</code>; there is no API key.</li>
-    <li>The site uses the <code>/measles-dashboard/</code> path on GitHub Pages.</li>
+    <li>Update the repository documentation to reflect the final architecture and workflows.</li>
+    <li>Resolve and close any remaining outstanding issues.</li>
   </ul>
-  <p>The technical overview and data URL format are maintained in <a href="https://github.com/ACCIDDA/measles-dashboard/blob/main/ARCHITECTURE.md"><code>ARCHITECTURE.md</code></a> and <a href="https://github.com/ACCIDDA/measles-dashboard/blob/main/API.md"><code>API.md</code></a>.</p>
 
-  <h2>Recommended client-controlled setup</h2>
-  <p>The recommended final arrangement is an <code>ACCIDDA</code>-owned GitHub repository and GitHub Pages site:</p>
-  <pre><code>https://github.com/ACCIDDA/measles-dashboard
-https://accidda.github.io/measles-dashboard/</code></pre>
-  <p>The client should control the ACCIDDA organization, its administrators, the repository settings, and the GitHub Pages site. State repositories may remain owned by their contributing organizations as long as they are public and continue to publish the expected files. The dashboard reads those repositories rather than copying their data into the dashboard repository.</p>
+  <h2>5. Running and Maintaining the Dashboard</h2>
 
-  <h3>Transfer and launch checklist</h3>
-  <p>A client administrator should complete these steps with the development team:</p>
-  <ol>
-    <li><strong>Create or transfer the dashboard repository</strong> to the client&rsquo;s <code>ACCIDDA</code> organization. Preserve the repository history and the <code>main</code> branch.</li>
-    <li><strong>Enable GitHub Pages</strong> for the dashboard repository using <strong>GitHub Actions</strong> as the source. The repository already contains a deployment workflow that installs Node 20, builds the site, and uploads the result to Pages.</li>
-    <li><strong>Merge and deploy the reviewed production branch.</strong> The deployment workflow runs on pushes to <code>main</code>; it can also be started manually from the Actions page.</li>
-    <li><strong>Open the published URL</strong> and verify the national map, North Carolina state view, county drill-down, school details, and the API page.</li>
-  </ol>
+  <p>Carl does not need to install anything to use the published dashboard. However, ACCIDDA's developers can run the application locally to make future changes.</p>
 
-  <h2>How a developer can obtain and run the project</h2>
-  <p>The client&rsquo;s development team can work locally without a special server:</p>
+  <p>With Git and Node.js 20 installed, a developer can run the dashboard using the following commands:</p>
+
   <pre><code>git clone https://github.com/ACCIDDA/measles-dashboard.git
 cd measles-dashboard
-nvm use                 # uses the Node version in .nvmrc (currently Node 20)
 npm ci
-npm run dev             # opens a local development site</code></pre>
-  <p>Before merging a change, run the same checks used by the project:</p>
-  <pre><code>npm run lint
-npm test
-npm run build</code></pre>
-  <p>The build is the important launch check: it regenerates the data/API artifacts, creates the production bundle, and is the same general operation used by GitHub Actions. A pull request should be reviewed before it reaches <code>main</code>.</p>
+npm run dev</code></pre>
 
-  <h2>State data: how the pieces fit together</h2>
-  <p>The repositories have separate responsibilities:</p>
-  <ul>
-    <li><a href="https://github.com/ACCIDDA/measles-AA"><code>measles-AA</code></a> is the common template and preparation/validation path for state data.</li>
-    <li><a href="https://github.com/cgbryan1/measles-NC"><code>measles-NC</code></a> is the current public North Carolina data repository.</li>
-    <li><a href="https://github.com/cgbryan1/measles-CA"><code>measles-CA</code></a> is the current public California data repository.</li>
-  </ul>
-  <p>The common bundle uses this structure:</p>
-  <pre><code>states.csv
-states/&lt;state-code&gt;.csv
-states/&lt;state-code&gt;/schools.csv</code></pre>
-  <p>The state code, state FIPS, state name, county/school identities, and coverage columns must pass the shared schema. Missing measurements must remain blank; they must not be changed to zero. The preparation example and validation commands are documented in the <a href="https://github.com/ACCIDDA/measles-AA#readme"><code>measles-AA</code> README</a> and <a href="https://github.com/ACCIDDA/measles-AA/blob/main/docs/VALIDATION.md"><code>VALIDATION.md</code></a>.</p>
+  <p>The local dashboard can then be accessed at the address printed in the terminal.</p>
 
-  <h3>Registering a state repository</h3>
-  <p>Once the dashboard&rsquo;s state-registration workflow is part of the production branch, a state maintainer can:</p>
+  <p>The repository's <a href="https://github.com/ACCIDDA/measles-dashboard#readme">README</a> and <a href="https://github.com/ACCIDDA/measles-dashboard/blob/main/ARCHITECTURE.md">architecture documentation</a> provide references for future development.</p>
+
+  <p>Changes should be tested locally and submitted through a pull request. Once approved changes are merged into the main branch, GitHub Actions will deploy the updated dashboard.</p>
+
+  <h2>6. Updating Data and Adding States</h2>
+
+  <p>One of the main objectives of our work this semester was to make it easier for ACCIDDA and its collaborators to incorporate data from additional states without having to modify the dashboard code.</p>
+
+  <p>To add a new state, a contributor will:</p>
+
   <ol>
-    <li>Open the dashboard repository&rsquo;s <strong>Actions</strong> tab.</li>
-    <li>Choose <strong>Register State Repository</strong> and select <strong>Run workflow</strong>.</li>
-    <li>Enter the two-letter state code and the state repository&rsquo;s HTTPS URL.</li>
-    <li>Wait for the workflow to validate the public repository and open a pull request.</li>
-    <li>Have a dashboard administrator review the repository URL, source commit, dataset path, row counts, and validation results.</li>
-    <li>Merge the pull request only after the public data endpoint is confirmed.</li>
+    <li>Create a state data repository using the <code>measles-AA</code> template.</li>
+    <li>Prepare and validate the vaccination data according to the documented format.</li>
+    <li>Publish the prepared data from the state repository.</li>
+    <li>Run the dashboard's state registration workflow with the state code and repository URL.</li>
+    <li>Have an ACCIDDA maintainer review and merge the resulting pull request.</li>
+    <li>Verify that the new state appears correctly on the published dashboard.</li>
   </ol>
-  <p>This workflow reads public metadata and CSV blobs; it does not execute code from the state repository. The detailed procedure is in <a href="https://github.com/ACCIDDA/measles-dashboard/blob/main/REGISTRATION.md"><code>REGISTRATION.md</code></a>.</p>
 
-  <h2>Routine maintenance</h2>
-  <h3>Updating existing state data</h3>
-  <ol>
-    <li>Obtain the approved source data and document its source and reporting period.</li>
-    <li>Place the raw inputs in the state repository&rsquo;s local input area.</li>
-    <li>Run the <code>measles-AA</code> preparation and validation process.</li>
-    <li>Review row counts, state/county names, and a sample of coverage values.</li>
-    <li>Publish the prepared CSV bundle from the state repository.</li>
-    <li>Run the dashboard checks and verify the public URLs in a browser.</li>
-  </ol>
-  <p>The current registration design records a source commit so reviewers can tell which data version is being used. Updates currently require a maintainer&rsquo;s PR approval to trigger automatic deployment.</p>
+  <p>Existing state datasets can be updated using the same preparation and validation process, followed by an update to the dashboard's state registration.</p>
 
-  <h3>Adding another state</h3>
-  <p>Use the same state-repository format, validate the bundle, and submit it through the registration workflow. The dashboard&rsquo;s state registry is intended to be the single source of truth; adding a state should not require rewriting the map or page components.</p>
+  <p>Detailed instructions are available in the <a href="https://github.com/ACCIDDA/measles-AA">state data template</a> and the dashboard's <a href="https://github.com/ACCIDDA/measles-dashboard/blob/main/REGISTRATION.md">registration documentation</a>.</p>
 
-  <h3>Troubleshooting examples</h3>
+  <h2>7. Final Client Meeting</h2>
+
+  <p>Our final client meeting with Carl is scheduled for <strong>Wednesday, December 9, 2026, at 11:30 AM.</strong> Since Carl already owns the repositories and is familiar with the project, this meeting will focus on reviewing our final changes and ensuring that he has everything necessary to continue maintaining and expanding the dashboard.</p>
+
+  <p>During the meeting, we will:</p>
+
   <ul>
-    <li><strong>The site is blank or a route returns 404:</strong> check the GitHub Actions deployment run and confirm the Pages source is GitHub Actions. The deployment copies the app entry point to <code>404.html</code> so direct links can load.</li>
-    <li><strong>A state is grey or has no county/school detail:</strong> check that its registry entry and public <code>meta.json</code>/CSV URLs are reachable, and that the repository uses lowercase state paths and the required schema.</li>
-    <li><strong>A build fails after a data change:</strong> run the state validation first, then <code>npm run build</code>; do not publish synthetic example data from <code>measles-AA</code>.</li>
-    <li><strong>A new data source is unavailable:</strong> leave the measurement missing and explain the limitation. Do not infer a zero value.</li>
+    <li>Demonstrate the final deployed dashboard.</li>
+    <li>Walk through the process of updating existing state data and registering additional states.</li>
+    <li>Review the updated repository documentation.</li>
+    <li>Address any remaining questions or concerns from Carl.</li>
   </ul>
 
-  <h2>Cost and capacity expectations</h2>
-  <ul>
-    <li>GitHub Pages and GitHub Actions are normally available at no additional charge for a public GitHub repository, subject to GitHub&rsquo;s current quotas and policies.</li>
-    <li>There is no application database, paid API, or always-on cloud server.</li>
-    <li>A custom domain has an ordinary domain-registration cost if the client chooses one.</li>
-    <li>Private repositories, private CI usage, unusually large traffic, or additional GitHub storage may incur GitHub charges under the client&rsquo;s plan.</li>
-    <li>The main ongoing cost is staff time: reviewing source data, running validation, responding to broken public data links, and maintaining dependencies.</li>
-  </ul>
-  <p>If usage grows substantially, the client should monitor GitHub Pages bandwidth and Actions usage. The static build can be moved to another static host later, but that would be a hosting migration rather than a change to the application itself.</p>
+  <p>Following the meeting, we will email Carl the live dashboard URL, relevant repository links, documentation, and our project website.</p>
 
 </main>
 
